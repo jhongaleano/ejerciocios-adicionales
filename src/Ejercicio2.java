@@ -48,6 +48,8 @@ public class Ejercicio2 {
         } catch (Exception e) {
             System.out.println("error en: "+e);
             throw new RuntimeException(e);
+        }finally {
+            dr.quit();
         }
     }
 }
