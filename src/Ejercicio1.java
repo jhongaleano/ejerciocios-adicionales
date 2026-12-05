@@ -43,7 +43,7 @@ class Ejercico1{
             elemento.click();
             wt.until(ExpectedConditions.visibilityOfElementLocated(By.className("name")));
 
-            captura("20_detalle");
+            captura("02_detalle");
 
             wt.until(ExpectedConditions.elementToBeClickable(By.xpath("//a [text()='Add to cart']"))).click();
 
